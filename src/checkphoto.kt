@@ -1,0 +1,3 @@
+interface checkphoto {
+    fun showcheckphoto()
+}
