@@ -1,17 +1,16 @@
-import pizzapeter
 import kotlin.system.exitProcess
 
 fun main() {
-    val pizzapeter = pizzapeter(
+    val pizzapeter = PizzaPeter(
         neapolitanpizzaprice = 175.0, romanpizzaprice = 241.5,
         sicilianpizzaprice = 167.5, tyroleanpizzaprice = 215.0
     )
-    val pizzamoscow = pizzamoscow(
+    val pizzamoscow = PizzaMoscow(
         neapolitanpizzaprice = 215.0, romanpizzaprice = 250.5,
         sicilianpizzaprice = 180.5, tyroleanpizzaprice = 240.0
     )
 
-    var currentpizzacity: pizzacity
+    var currentpizzacity: PizzaCity
     while (true) {
         println("Добрый день! Выберите город")
         println("1. Москва\n2. Санкт-Петербург\n\n0. Выход из программы")
@@ -34,7 +33,7 @@ fun main() {
     }
 }
 
-private fun selectpizza(currentpizzacity: pizzacity) {
+private fun selectpizza(currentpizzacity: PizzaCity) {
     when (readln()) {
         "1" -> {
             currentpizzacity.neapolitanpizzasale()
@@ -64,7 +63,7 @@ private fun selectpizza(currentpizzacity: pizzacity) {
     }
 }
 
-fun selectaddservice(currentpizzacity: pizzacity) {
+fun selectaddservice(currentpizzacity: PizzaCity) {
     when (currentpizzacity) {
         is checkphoto -> currentpizzacity.showcheckphoto()
         is drink -> currentpizzacity.drinksale() 

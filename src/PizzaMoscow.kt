@@ -1,7 +1,7 @@
-class pizzamoscow(
+class PizzaMoscow(
     neapolitanpizzaprice: Double, romanpizzaprice: Double,
     sicilianpizzaprice: Double, tyroleanpizzaprice: Double
-) : pizzacity(
+) : PizzaCity(
     neapolitanpizzaprice, romanpizzaprice,
     sicilianpizzaprice, tyroleanpizzaprice
 ), checkphoto {

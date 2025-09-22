@@ -1,4 +1,4 @@
-abstract class pizzacity (
+abstract class PizzaCity (
     val neapolitanpizzaprice: Double, val romanpizzaprice: Double,
     val sicilianpizzaprice: Double, val tyroleanpizzaprice: Double
 ) {
